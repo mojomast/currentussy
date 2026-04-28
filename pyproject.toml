@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "currentussy"
+version = "0.1.0"
+description = "Thermohaline circulation for travel flow and energy management"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Ussyverse Tournament"}]
+license = {text = "MIT"}
+keywords = ["travel", "energy", "oceanography", "cli", "sqlite"]
+classifiers = ["Programming Language :: Python :: 3"]
+
+[project.scripts]
+current = "current.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
